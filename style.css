@@ -1,0 +1,81 @@
+@font-face {
+    font-family: "Montserrat";
+    src: url(fonts/Montserrat-VariableFont_wght.ttf) format(truetype);
+}
+
+@font-face {
+    font-family: "Moglan";
+    src: url(fonts/Moglan_DEMO.ttf) format(truetype);
+}
+
+body {
+    margin: 10px 50px;
+    background-color: #f7f4e9;
+    padding: 0px;
+}
+
+header {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+}
+
+ul{
+    display: flex;
+    width: 25%;
+    justify-content: space-around;
+    margin-left: 0px;
+}
+
+ul li {
+    width: 100%;
+    list-style: none;
+    margin-left: 0px;
+    color: #1f1f1f;
+    font-family: "Montserrat";
+    font-weight: 500;
+
+}
+
+.deco{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.deco1{
+    height: 2px;
+    width: 30px;
+    border-bottom: 2px solid #1f1f1f;
+    padding-top: 5px;
+}
+
+.deco2 {
+    height: 2px;
+    width: 20px;
+    border-bottom: 2px solid #1f1f1f;
+    padding-top: 2px;
+}
+
+h1 {
+    font-family: "Moglan";
+    text-transform: uppercase;
+    color: #f5221b;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    font-size: 20rem;
+    text-align: center;
+    font-weight: 100;
+    text-decoration: underline 2px;
+    text-underline-offset: 50px;
+}
+
+.bground-img {
+    background-image: url(img/bg.png);
+    height: 50vh;
+    width: 100%;
+    background-size: cover;
+    margin-top: 0px;
+
+}
